@@ -1,0 +1,15 @@
+# compiled object files
+*.o
+.obj/
+obj/
+
+# compiled test binaries
+*-test
+*test_main
+
+# generated output images
+assets/output_*.bmp
+
+# os generated files
+.DS_Store
+Thumbs.db
